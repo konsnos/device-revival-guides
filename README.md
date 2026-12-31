@@ -6,6 +6,7 @@ Step-by-step logs of giving old devices a second life: jailbreaking them, or rep
 
 | Device | Before | After | Date |
 |---|---|---|---|
+| [**Xiaomi Redmi Note 6 Pro** (tulip)](xiaomi-redmi-note-6-pro-lineageos/README.md) | Android 9, MIUI 12 | Unofficial LineageOS 22.1 (Android 15) | December 2026 |
 | [**Samsung Galaxy A21s** (SM-A217F)](samsung-a21s-lineageos/README.md) | Android 12, One UI 4.1 | Official LineageOS 24.0 (Android 17) | December 2026 |
 | [**Lenovo Tab 4 10** (TB-X304L)](lenovo-tab4-10-lineageos/README.md) | Android 8.1 | Unofficial LineageOS 17.1 (Android 10) | December 2026 |
 | [**Kindle 4 non-touch** (D01100)](kindle-4-jailbreak/README.md) | Wouldn't start | Jailbroken, with KUAL and KOReader | December 2026 |
